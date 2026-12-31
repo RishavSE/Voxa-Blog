@@ -397,7 +397,11 @@ function App() {
   };
 
   return (
-    <div className={`App ${activeBlog ? "blurred" : ""}`}>
+    <div
+      className={`App ${activeBlog ? "blurred" : ""} ${
+        showLogin ? "login-view" : ""
+      }`}
+    >
       {toast.show && (
         <div
           className={`blog-toast ${

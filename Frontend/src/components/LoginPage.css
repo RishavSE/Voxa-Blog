@@ -3,6 +3,32 @@
   padding-top: 40px;
 }
 
+.App.login-view {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.App.login-view > .login-container {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vh, 2.5rem) 1rem;
+  transform: translateY(clamp(-2rem, -4vh, -1rem));
+}
+
+.App.login-view > .login-container > .login-box {
+  width: min(100%, 400px);
+}
+
+@media (max-height: 600px) {
+  .App.login-view > .login-container {
+    transform: none;
+  }
+}
+
 .login-title {
   font-size: 24px;
   color: #f25c9c;

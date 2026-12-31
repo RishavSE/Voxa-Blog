@@ -196,6 +196,11 @@ html[data-theme="dark"] .create-blog-page textarea {
   border-radius: 8px !important;
 }
 
+html[data-theme="dark"] .create-blog-page .image-crop-controls input[type="range"] {
+  border: 0 !important;
+  background: transparent;
+}
+
 html[data-theme="dark"] .create-blog-page > div[style*="border: 1px solid #ccc"] {
   border-color: var(--border) !important;
 }
