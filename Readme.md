@@ -10,20 +10,21 @@
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
 
 </p>
- <p align="center"> A modern full-stack blogging platform enabling users to create rich content, interact socially, and manage their digital presence seamlessly. </p>
+ <p align="center"> Voxalog is an AI-powered full-stack blogging platform where creators can turn images and prompts into editable blog drafts, publish their stories, and connect with readers. </p>
 <h2 align="center">📌 Overview</h2>
 
-Voxalog is a feature-rich blogging platform built using the MERN stack, designed to provide a seamless content creation and interaction experience.
+Voxalog is an AI-powered blogging platform built using the MERN stack. Alongside a rich-text editor and social features, creators can provide an image and a writing prompt to generate a blog title, description, and editable draft with the Gemini API.
 
-The platform integrates secure authentication, rich text editing, and real-time engagement into a unified ecosystem.
+The platform integrates secure authentication, AI-assisted writing, rich text editing, and community engagement into one content-creation experience.
 
-It focuses on delivering a smooth user experience, scalability, and interactive communication between users.
+Generated drafts are starting points that creators can review and edit before publishing.
 
-<h2 align="center">🧠 Vision</h2> <p align="center"> <b>Content creation should be simple, expressive, and interactive.</b> </p>
+<h2 align="center">🧠 Vision</h2> <p align="center"> <b>Content creation should be AI-assisted, expressive, and interactive.</b> </p>
 
 Voxalog aims to:
 
 • Enable effortless blog creation
+• Turn images and prompts into editable blog drafts
 • Encourage social engagement
 • Provide a secure user environment
 • Deliver a clean and responsive experience
@@ -33,6 +34,7 @@ Voxalog aims to:
 
 ✔ Secure authentication system
 ✔ Rich text blogging experience
+✔ Gemini-powered blog title, description, and draft generation from an image and prompt
 ✔ Real-time likes & comments
 ✔ Personalized user dashboards
 ✔ Responsive modern UI
@@ -68,6 +70,8 @@ Rich Text Editor Features
 • Text color and highlight
 • Text alignment (left, center, right)
 • Image and video uploads
+• Image preview and crop controls
+• Generate an editable blog title, description, and body from an uploaded image and prompt
 
 <h2 align="center">🌐 Social Interaction Engine</h2>
 
@@ -104,15 +108,19 @@ Features
 • Seamless navigation
 
 <h2 align="center">🧱 Tech Stack</h2>
-Layer	Technology
-Frontend	React.js
-Backend	Node.js + Express
-Database	MongoDB
-Media Storage Cloudinary  
-Authentication	JWT
-Security	Bcrypt
-API Communication	Axios
-Styling	CSS
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React.js |
+| Backend | Node.js + Express |
+| Database | MongoDB |
+| Media storage | Cloudinary |
+| Authentication | JWT |
+| Security | bcrypt |
+| API communication | Axios |
+| AI content generation | Gemini 2.5 Flash API |
+| Styling | CSS |
+
 <h2 align="center">⚡ Architecture Highlights</h2>
 
 Voxalog follows scalable and maintainable system design principles.
@@ -120,6 +128,7 @@ Voxalog follows scalable and maintainable system design principles.
 • Modular MERN architecture
 • Secure authentication flow
 • Efficient API communication
+• Gemini API key and image-generation requests handled by the backend
 • Clean frontend-backend separation
 • Optimized data handling
 
@@ -128,7 +137,7 @@ Voxalog follows scalable and maintainable system design principles.
 • Admin dashboard with analytics
 • Blog search & tag filtering
 • SEO optimization
-• AI blog suggestions & summaries
+• More AI writing tools and summaries
 • Notification system
 
 <h2 align="center">🚀 Project Status</h2>
@@ -152,3 +161,7 @@ Submit a pull request
 </p> <p align="center"> 📫 Email: rishavse06@gmail.com </p>
 <h2 align="center">⭐ Final Thought</h2> <p align="center"> Voxalog is built for creators who believe content should be<br><br> <b>expressive • interactive • impactful</b> </p> <p align="center"> 🎥 <b>Create. Share. Engage.</b> </p>
 <h2 align="center">📜 License</h2> <p align="center"> This project is licensed under the <b>MIT License</b> </p>
+
+## AI blog draft generation
+
+The blog editor can generate a title, description, and editable blog body from an uploaded image and your prompt using the Gemini 2.5 Flash API. Add `GEMINI_API_KEY` to `backend/.env` and restart the backend. Keep the API key on the backend; do not add it to the frontend environment. Images for generation must be 10 MB or smaller, and prompts are limited to 2,000 characters. Review and edit generated drafts before publishing.
